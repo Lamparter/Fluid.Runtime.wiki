@@ -6,4 +6,4 @@
 ### [[🗃️ Foundation|classes]]
 > [`System`](classes.system)
 >
-> [`Riverside`](classes.andrexial)
+> [`Riverside`](classes.riverside)
