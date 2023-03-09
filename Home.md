@@ -6,7 +6,7 @@
 
 **Flux documentation and the [[basic classes|classes.system]] all in one repo!**
 
-Welcome to the Flux documentation. Here you'll find **useful information** and **other titbits** for your use.
+Welcome to the Flux documentation. Here you'll find **useful information** and [**other titbits**](#-titbits) for your use.
 
 ### 📝 Titbits
 
