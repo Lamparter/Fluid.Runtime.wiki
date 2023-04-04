@@ -3,7 +3,9 @@
 ### [[🏡 Home|home]]
 > `no subdirectories`
 
-### [[🗃️ Foundation|classes]]
+### [[🗃️ Classes|classes]]
 > [`System`](classes.system)
 >
 > [`Riverside`](classes.riverside)
+>
+> [`Foundation`](classes.foundation)
