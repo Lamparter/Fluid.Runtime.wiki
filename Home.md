@@ -12,4 +12,4 @@ Welcome to the Fluid Runtime documentation. Here you'll find **useful informatio
 
 ### 📝 Titbits
 
-Whenever you see a 📝 Note icon, that means that the piece of information is a titbit, an extra and perhaps irrelevant piece of information, or a tip.
+Whenever you see a **📝 Note** icon, that means that the piece of information is a titbit, an extra and perhaps irrelevant piece of information, or a tip.
