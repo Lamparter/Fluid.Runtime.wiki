@@ -6,6 +6,8 @@
 ### [[🗃️ Classes|classes]]
 > [`System`](classes.system)
 >
-> [`Riverside`](classes.riverside)
->
 > [`Foundation`](classes.foundation)
+>
+> ---
+>
+> [`Riverside`](classes.riverside)
